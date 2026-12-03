@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+Irvine.local.props
+*.obj
+*.exe
+*.pdb
+*.ilk
