@@ -5,9 +5,9 @@ INCLUDE Irvine32.inc
 INCLUDE COAOutput.inc
 
 .data
-    rawReadings         SBYTE -255, -255, -25, 193
-    correction          SBYTE 10
-    referenceValue      SWORD -100000
+    rawReadings         SBYTE -128, -2, 0, 127
+    correction          SBYTE 3
+    referenceValue      SWORD 10
     READINGS_COUNT      EQU LENGTHOF rawReadings
 
     correctedReadings   SDWORD READINGS_COUNT DUP(?)
