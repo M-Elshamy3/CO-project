@@ -5,6 +5,7 @@ INCLUDE Irvine32.inc
 INCLUDE COAOutput.inc
 
 .data
+    ; Predefined inputs (Default: Test Case T01)
     rawReadings         SBYTE -128, -2, 0, 127
     correction          SBYTE 3
     referenceValue      SWORD 10

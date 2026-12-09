@@ -4,16 +4,18 @@
 
 - Project ID: MASM-P01
 - Project title: Sensor Calibration and Deviation Analyzer
-- Team number: [FILL IN: Team NN]
+- Team number: Team 12
 
 ## Team Members
 
 | Student name | Student ID | Main contribution |
 |---|---|---|
-| [FILL IN: Student 1 Name] | [FILL IN: ID] | [FILL IN: Contribution] |
-| [FILL IN: Student 2 Name] | [FILL IN: ID] | [FILL IN: Contribution] |
-| [FILL IN: Student 3 Name] | [FILL IN: ID] | [FILL IN: Contribution] |
-| [FILL IN: Student 4 Name] | [FILL IN: ID] | [FILL IN: Contribution] |
+| Ibrahim Mohamed Ismail Abdelaziz | 212400013 | Team Leader; Visual Studio / Irvine32 build setup, `resultsReady` debugger verification, and final integration review |
+| Mazen Ashraf Mohamed Abdelsadek | 212400707 | Stage 4 console report output in `Main.asm` (`WriteString`, `Crlf`, `COA_PrintArray` signed `SDWORD` formatting) and `T01`–`T02` console verification |
+| Mark Osama Gamal Fawzy | 212401239 | `.data` declarations (`SBYTE`/`SWORD`/`SDWORD`, `READINGS_COUNT`) and Stage 1 register/index initialization |
+| Mina Osama Selim | 212401873 | Stage 2 sign extension & calibration (`MOVSX`, `add eax, ebx`, and `correctedReadings` scaled indexing) |
+| Haneen Hossam Eldin Hamed | 212400401 | Stage 2 deviation & `EDI` accumulation, Stage 3 `totalDeviation` storage, and `T03`–`T04` boundary testing |
+| Omar Khaled Hassan Kadry Mostafa | 212400646 | Edge-case testing (`T05`–`T08`), `Evidence/` verification, and documentation (`README.md`, `TestReport.md`) |
 
 ## Application Overview
 
@@ -36,6 +38,10 @@ The program follows the four-stage COA MASM architecture in `Main.asm` using onl
 - Public tests passed: 8 / 8 (`T01`–`T08`)
 - Public tests failed: 0
 - Known limitations: None for the specified domain; assumes exactly four valid `SBYTE` readings within `-128..127`, `SBYTE` correction within `-128..127`, and `SWORD` reference within `-32768..32767` so all 32-bit intermediate and summed results fit in `SDWORD` without overflow.
+
+## AI Assistance Declaration
+
+The team designed, implemented, and verified the MASM solution in `Main.asm`. AI assistance was limited to minor support in formatting the debugger evidence screenshots and organizing the documentation and test report (`README.md` and `TestReport.md`).
 
 ## Team Declaration
 

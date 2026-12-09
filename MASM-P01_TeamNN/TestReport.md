@@ -19,4 +19,5 @@ Passed: 8 · Failed: 0 · Not run: 0
 
 - All eight test cases were executed independently by replacing only the three `.data` input declarations (`rawReadings`, `correction`, `referenceValue`), rebuilding the 32-bit x86 binary with Microsoft Macro Assembler (`ml.exe`) and `link.exe` against `Irvine32.lib`, pausing at the `resultsReady` (`nop`) breakpoint under the Win32 debugger to inspect CPU registers and live `.data` memory, and running to normal completion (`exit` code `0`).
 - No arithmetic overflow or unintended memory modification occurred in any test case; all input variables remained unchanged in memory.
+- **Problems & Environment Notes:** Initial builds required configuring a local `Irvine.local.props` path and matching the installed Visual Studio platform toolset (`v145` on VS 2026 vs starter `v143` on VS 2022). Additionally, inputs outside signed `SBYTE` (`-128..127`) such as `128..255` assemble in MASM as negative two's-complement bytes, so valid test inputs must stay within the documented `SBYTE`/`SWORD` bounds.
 - Default `T01` input declarations have been restored in `Main.asm` prior to packaging.
